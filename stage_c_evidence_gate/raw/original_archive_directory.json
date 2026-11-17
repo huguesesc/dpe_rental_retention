@@ -1,0 +1,625 @@
+[
+  {
+    "name": "csv/",
+    "method": 0,
+    "compressed": 0,
+    "uncompressed": 0,
+    "offset": 0
+  },
+  {
+    "name": "doc/",
+    "method": 0,
+    "compressed": 0,
+    "uncompressed": 0,
+    "offset": 34
+  },
+  {
+    "name": "doc/README.md",
+    "method": 8,
+    "compressed": 1669,
+    "uncompressed": 3561,
+    "offset": 68
+  },
+  {
+    "name": "doc/documentation.xlsx",
+    "method": 8,
+    "compressed": 93253,
+    "uncompressed": 95840,
+    "offset": 1780
+  },
+  {
+    "name": "csv/batiment_groupe_bdtopo_zoac.csv",
+    "method": 8,
+    "compressed": 43022,
+    "uncompressed": 212361,
+    "offset": 95085
+  },
+  {
+    "name": "csv/rel_batiment_groupe_dpe_logement.csv",
+    "method": 8,
+    "compressed": 125980,
+    "uncompressed": 671986,
+    "offset": 138172
+  },
+  {
+    "name": "csv/batiment_groupe_radon.csv",
+    "method": 8,
+    "compressed": 935988,
+    "uncompressed": 2866432,
+    "offset": 264222
+  },
+  {
+    "name": "csv/rel_batiment_groupe_dvf_open.csv",
+    "method": 8,
+    "compressed": 266347,
+    "uncompressed": 646573,
+    "offset": 1200269
+  },
+  {
+    "name": "csv/rel_batiment_groupe_osm_building.csvt",
+    "method": 8,
+    "compressed": 30,
+    "uncompressed": 38,
+    "offset": 1466682
+  },
+  {
+    "name": "csv/rel_batiment_groupe_adresse.csv",
+    "method": 8,
+    "compressed": 1915539,
+    "uncompressed": 7803869,
+    "offset": 1466783
+  },
+  {
+    "name": "csv/batiment_groupe_qpv.csvt",
+    "method": 8,
+    "compressed": 19,
+    "uncompressed": 28,
+    "offset": 3382387
+  },
+  {
+    "name": "csv/batiment_groupe_bpe.csv",
+    "method": 8,
+    "compressed": 14035,
+    "uncompressed": 58615,
+    "offset": 3382464
+  },
+  {
+    "name": "csv/rel_batiment_construction_adresse.csvt",
+    "method": 8,
+    "compressed": 36,
+    "uncompressed": 61,
+    "offset": 3396556
+  },
+  {
+    "name": "csv/rel_batiment_groupe_bpe.csv",
+    "method": 8,
+    "compressed": 27049,
+    "uncompressed": 73653,
+    "offset": 3396664
+  },
+  {
+    "name": "csv/batiment_groupe_geospx.csvt",
+    "method": 8,
+    "compressed": 38,
+    "uncompressed": 68,
+    "offset": 3423774
+  },
+  {
+    "name": "csv/adresse_metrique.csv",
+    "method": 8,
+    "compressed": 55037,
+    "uncompressed": 524291,
+    "offset": 3423873
+  },
+  {
+    "name": "csv/batiment_groupe_geospx.csv",
+    "method": 8,
+    "compressed": 976909,
+    "uncompressed": 3317759,
+    "offset": 3478964
+  },
+  {
+    "name": "csv/batiment_groupe_dle_elec_multimillesime.csvt",
+    "method": 8,
+    "compressed": 33,
+    "uncompressed": 130,
+    "offset": 4455933
+  },
+  {
+    "name": "csv/rel_batiment_groupe_proprietaire.csv",
+    "method": 8,
+    "compressed": 33196,
+    "uncompressed": 120919,
+    "offset": 4456044
+  },
+  {
+    "name": "csv/batiment_groupe_bdtopo_equ.csvt",
+    "method": 8,
+    "compressed": 31,
+    "uncompressed": 66,
+    "offset": 4489310
+  },
+  {
+    "name": "csv/rel_batiment_groupe_dpe_logement.csvt",
+    "method": 8,
+    "compressed": 24,
+    "uncompressed": 56,
+    "offset": 4489406
+  },
+  {
+    "name": "csv/batiment_groupe_rpls.csv",
+    "method": 8,
+    "compressed": 10260,
+    "uncompressed": 54065,
+    "offset": 4489501
+  },
+  {
+    "name": "csv/adresse_metrique.csvt",
+    "method": 8,
+    "compressed": 25,
+    "uncompressed": 33,
+    "offset": 4499819
+  },
+  {
+    "name": "csv/parcelle.csvt",
+    "method": 8,
+    "compressed": 25,
+    "uncompressed": 30,
+    "offset": 4499899
+  },
+  {
+    "name": "csv/batiment_groupe_rpls.csvt",
+    "method": 8,
+    "compressed": 65,
+    "uncompressed": 206,
+    "offset": 4499971
+  },
+  {
+    "name": "csv/batiment_groupe_dle_gaz_multimillesime.csvt",
+    "method": 8,
+    "compressed": 33,
+    "uncompressed": 130,
+    "offset": 4500095
+  },
+  {
+    "name": "csv/rel_batiment_groupe_bdtopo_equ.csvt",
+    "method": 8,
+    "compressed": 20,
+    "uncompressed": 35,
+    "offset": 4500205
+  },
+  {
+    "name": "csv/batiment_groupe_merimee.csv",
+    "method": 8,
+    "compressed": 307262,
+    "uncompressed": 1156323,
+    "offset": 4500294
+  },
+  {
+    "name": "csv/batiment_construction.csvt",
+    "method": 8,
+    "compressed": 51,
+    "uncompressed": 91,
+    "offset": 4807617
+  },
+  {
+    "name": "csv/batiment_groupe_dle_gaz_multimillesime.csv",
+    "method": 8,
+    "compressed": 88,
+    "uncompressed": 169,
+    "offset": 4807728
+  },
+  {
+    "name": "csv/rel_batiment_groupe_merimee.csvt",
+    "method": 8,
+    "compressed": 34,
+    "uncompressed": 50,
+    "offset": 4807892
+  },
+  {
+    "name": "csv/batiment_groupe.csv",
+    "method": 8,
+    "compressed": 7545934,
+    "uncompressed": 27649588,
+    "offset": 4807992
+  },
+  {
+    "name": "csv/batiment_groupe_radon.csvt",
+    "method": 8,
+    "compressed": 19,
+    "uncompressed": 28,
+    "offset": 12353979
+  },
+  {
+    "name": "csv/batiment_groupe.csvt",
+    "method": 8,
+    "compressed": 48,
+    "uncompressed": 84,
+    "offset": 12354058
+  },
+  {
+    "name": "csv/parcelle.csv",
+    "method": 8,
+    "compressed": 19255523,
+    "uncompressed": 60036820,
+    "offset": 12354160
+  },
+  {
+    "name": "csv/rel_batiment_groupe_bpe.csvt",
+    "method": 8,
+    "compressed": 21,
+    "uncompressed": 35,
+    "offset": 31609729
+  },
+  {
+    "name": "csv/rel_batiment_groupe_dvf_open.csvt",
+    "method": 8,
+    "compressed": 42,
+    "uncompressed": 77,
+    "offset": 31609812
+  },
+  {
+    "name": "csv/rel_batiment_groupe_parcelle.csv",
+    "method": 8,
+    "compressed": 1607743,
+    "uncompressed": 8226709,
+    "offset": 31609921
+  },
+  {
+    "name": "csv/batiment_groupe_ffo_bat.csvt",
+    "method": 8,
+    "compressed": 32,
+    "uncompressed": 58,
+    "offset": 33217730
+  },
+  {
+    "name": "csv/batiment_groupe_dle_reseaux_multimillesime.csv",
+    "method": 8,
+    "compressed": 789,
+    "uncompressed": 3380,
+    "offset": 33217824
+  },
+  {
+    "name": "csv/batiment_groupe_argiles.csv",
+    "method": 8,
+    "compressed": 518851,
+    "uncompressed": 1635994,
+    "offset": 33218693
+  },
+  {
+    "name": "csv/rel_batiment_groupe_bdtopo_zoa.csvt",
+    "method": 8,
+    "compressed": 20,
+    "uncompressed": 35,
+    "offset": 33737605
+  },
+  {
+    "name": "csv/batiment_groupe_dvf_open_statistique.csv",
+    "method": 8,
+    "compressed": 180134,
+    "uncompressed": 798387,
+    "offset": 33737694
+  },
+  {
+    "name": "csv/batiment_groupe_dpe_representatif_logement.csvt",
+    "method": 8,
+    "compressed": 138,
+    "uncompressed": 848,
+    "offset": 33917902
+  },
+  {
+    "name": "csv/rel_batiment_groupe_osm_building.csv",
+    "method": 8,
+    "compressed": 19548,
+    "uncompressed": 48105,
+    "offset": 33918121
+  },
+  {
+    "name": "csv/dpe_logement.csv",
+    "method": 8,
+    "compressed": 373253,
+    "uncompressed": 2820595,
+    "offset": 33937739
+  },
+  {
+    "name": "csv/batiment_groupe_dvf_open_statistique.csvt",
+    "method": 8,
+    "compressed": 37,
+    "uncompressed": 129,
+    "offset": 34311042
+  },
+  {
+    "name": "csv/batiment_groupe_dle_reseaux_multimillesime.csvt",
+    "method": 8,
+    "compressed": 45,
+    "uncompressed": 160,
+    "offset": 34311154
+  },
+  {
+    "name": "csv/rel_batiment_groupe_bdtopo_zoa.csv",
+    "method": 8,
+    "compressed": 77133,
+    "uncompressed": 289417,
+    "offset": 34311280
+  },
+  {
+    "name": "csv/rel_batiment_groupe_adresse.csvt",
+    "method": 8,
+    "compressed": 40,
+    "uncompressed": 63,
+    "offset": 34388481
+  },
+  {
+    "name": "csv/batiment_groupe_dpe_representatif_logement.csv",
+    "method": 8,
+    "compressed": 335728,
+    "uncompressed": 2149365,
+    "offset": 34388587
+  },
+  {
+    "name": "csv/rel_batiment_groupe_qpv.csvt",
+    "method": 8,
+    "compressed": 20,
+    "uncompressed": 35,
+    "offset": 34724395
+  },
+  {
+    "name": "csv/adresse.csvt",
+    "method": 8,
+    "compressed": 36,
+    "uncompressed": 91,
+    "offset": 34724477
+  },
+  {
+    "name": "csv/proprietaire.csv",
+    "method": 8,
+    "compressed": 27007,
+    "uncompressed": 90730,
+    "offset": 34724559
+  },
+  {
+    "name": "csv/batiment_groupe_ffo_bat.csv",
+    "method": 8,
+    "compressed": 824904,
+    "uncompressed": 4304967,
+    "offset": 34751616
+  },
+  {
+    "name": "csv/batiment_groupe_bpe.csvt",
+    "method": 8,
+    "compressed": 29,
+    "uncompressed": 36,
+    "offset": 35576581
+  },
+  {
+    "name": "csv/batiment_groupe_hthd.csv",
+    "method": 8,
+    "compressed": 316051,
+    "uncompressed": 1313464,
+    "offset": 35576668
+  },
+  {
+    "name": "csv/proprietaire.csvt",
+    "method": 8,
+    "compressed": 50,
+    "uncompressed": 97,
+    "offset": 35892777
+  },
+  {
+    "name": "csv/batiment_groupe_argiles.csvt",
+    "method": 8,
+    "compressed": 19,
+    "uncompressed": 28,
+    "offset": 35892878
+  },
+  {
+    "name": "csv/rel_batiment_groupe_bdtopo_equ.csv",
+    "method": 8,
+    "compressed": 322,
+    "uncompressed": 617,
+    "offset": 35892959
+  },
+  {
+    "name": "csv/rel_batiment_groupe_merimee.csv",
+    "method": 8,
+    "compressed": 1047414,
+    "uncompressed": 6326324,
+    "offset": 35893349
+  },
+  {
+    "name": "csv/batiment_groupe_bdtopo_equ.csv",
+    "method": 8,
+    "compressed": 313,
+    "uncompressed": 705,
+    "offset": 36940828
+  },
+  {
+    "name": "csv/rel_batiment_construction_adresse.csv",
+    "method": 8,
+    "compressed": 2089348,
+    "uncompressed": 7307452,
+    "offset": 36941205
+  },
+  {
+    "name": "csv/rel_batiment_groupe_rnc.csvt",
+    "method": 8,
+    "compressed": 24,
+    "uncompressed": 70,
+    "offset": 39030624
+  },
+  {
+    "name": "csv/batiment_groupe_bdtopo_zoac.csvt",
+    "method": 8,
+    "compressed": 31,
+    "uncompressed": 66,
+    "offset": 39030710
+  },
+  {
+    "name": "csv/batiment_groupe_adresse.csvt",
+    "method": 8,
+    "compressed": 30,
+    "uncompressed": 57,
+    "offset": 39030807
+  },
+  {
+    "name": "csv/batiment_groupe_bdtopo_bat.csv",
+    "method": 8,
+    "compressed": 1415227,
+    "uncompressed": 10159305,
+    "offset": 39030899
+  },
+  {
+    "name": "csv/batiment_groupe_merimee.csvt",
+    "method": 8,
+    "compressed": 33,
+    "uncompressed": 43,
+    "offset": 40446190
+  },
+  {
+    "name": "csv/batiment_groupe.prj",
+    "method": 8,
+    "compressed": 365,
+    "uncompressed": 682,
+    "offset": 40446285
+  },
+  {
+    "name": "csv/batiment_groupe_dpe_statistique_logement.csvt",
+    "method": 8,
+    "compressed": 29,
+    "uncompressed": 141,
+    "offset": 40446703
+  },
+  {
+    "name": "csv/batiment_groupe_adresse.csv",
+    "method": 8,
+    "compressed": 677120,
+    "uncompressed": 5646809,
+    "offset": 40446811
+  },
+  {
+    "name": "csv/rel_batiment_groupe_parcelle.csvt",
+    "method": 8,
+    "compressed": 39,
+    "uncompressed": 49,
+    "offset": 41123992
+  },
+  {
+    "name": "csv/adresse.csv",
+    "method": 8,
+    "compressed": 912515,
+    "uncompressed": 5465836,
+    "offset": 41124098
+  },
+  {
+    "name": "csv/batiment_groupe_bdtopo_bat.csvt",
+    "method": 8,
+    "compressed": 40,
+    "uncompressed": 105,
+    "offset": 42036658
+  },
+  {
+    "name": "csv/rel_batiment_groupe_rnc.csv",
+    "method": 8,
+    "compressed": 18331,
+    "uncompressed": 83554,
+    "offset": 42036763
+  },
+  {
+    "name": "csv/rel_batiment_groupe_qpv.csv",
+    "method": 8,
+    "compressed": 63,
+    "uncompressed": 79,
+    "offset": 42055155
+  },
+  {
+    "name": "csv/dpe_logement.csvt",
+    "method": 8,
+    "compressed": 133,
+    "uncompressed": 837,
+    "offset": 42055279
+  },
+  {
+    "name": "csv/batiment_groupe_dvf_open_representatif.csvt",
+    "method": 8,
+    "compressed": 47,
+    "uncompressed": 125,
+    "offset": 42055463
+  },
+  {
+    "name": "csv/batiment_groupe_hthd.csvt",
+    "method": 8,
+    "compressed": 42,
+    "uncompressed": 62,
+    "offset": 42055587
+  },
+  {
+    "name": "csv/batiment_groupe_dvf_open_representatif.csv",
+    "method": 8,
+    "compressed": 381450,
+    "uncompressed": 898952,
+    "offset": 42055688
+  },
+  {
+    "name": "csv/rel_batiment_groupe_bdtopo_bat.csvt",
+    "method": 8,
+    "compressed": 20,
+    "uncompressed": 35,
+    "offset": 42437214
+  },
+  {
+    "name": "csv/rel_batiment_groupe_bdtopo_bat.csv",
+    "method": 8,
+    "compressed": 2729839,
+    "uncompressed": 8802177,
+    "offset": 42437303
+  },
+  {
+    "name": "csv/rel_batiment_groupe_proprietaire.csvt",
+    "method": 8,
+    "compressed": 39,
+    "uncompressed": 56,
+    "offset": 45167210
+  },
+  {
+    "name": "csv/batiment_groupe_rnc.csvt",
+    "method": 8,
+    "compressed": 59,
+    "uncompressed": 121,
+    "offset": 45167320
+  },
+  {
+    "name": "csv/batiment_construction.csv",
+    "method": 8,
+    "compressed": 9998504,
+    "uncompressed": 32928561,
+    "offset": 45167437
+  },
+  {
+    "name": "csv/batiment_groupe_dpe_statistique_logement.csv",
+    "method": 8,
+    "compressed": 33512,
+    "uncompressed": 219098,
+    "offset": 55166000
+  },
+  {
+    "name": "csv/batiment_groupe_dle_elec_multimillesime.csv",
+    "method": 8,
+    "compressed": 22034,
+    "uncompressed": 93913,
+    "offset": 55199590
+  },
+  {
+    "name": "csv/batiment_groupe_qpv.csv",
+    "method": 8,
+    "compressed": 51,
+    "uncompressed": 55,
+    "offset": 55221701
+  },
+  {
+    "name": "csv/batiment_groupe_rnc.csv",
+    "method": 8,
+    "compressed": 3038,
+    "uncompressed": 8268,
+    "offset": 55221809
+  }
+]

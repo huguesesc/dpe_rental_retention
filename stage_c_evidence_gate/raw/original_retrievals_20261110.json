@@ -1,0 +1,48 @@
+[
+  {
+    "name": "ccthp_method",
+    "url": "https://doc-datafoncier.cerema.fr/doc/guide/ff/ccthp-occupation-du-local-dhabitation",
+    "status": 200,
+    "bytes": 87767,
+    "sha256": "311b16c0382453a1ee26f117c00af1282f6d3d771c51a1e640e207c9dbbbff11",
+    "utc": "2026-11-10T13:43:19.250942+00:00"
+  },
+  {
+    "name": "casd_fideli",
+    "url": "https://www.casd.eu/en/source/housing-and-individual-demographic-file/",
+    "status": 200,
+    "bytes": 217658,
+    "sha256": "2b484deaff6cd2b707d0fa26dcfa6b669c6b9fc5299d0c2159bd02fae543778e",
+    "utc": "2026-11-10T13:43:25.291368+00:00",
+    "wire_sha256": "8eeaae7713eac381422113735eec31693950ac80e3f3dae300f15ac0ffe79852",
+    "wire_bytes": 217706,
+    "decoded_from": "gzip"
+  },
+  {
+    "name": "casd_dpe",
+    "url": "https://www.casd.eu/source/base-dpe-dans-les-residences-principales-avec-variable-dappariement-a-fideli-et-poids-de-calage/",
+    "status": 200,
+    "bytes": 120465,
+    "sha256": "7b659e9fc2ee57ecf1bc9a809a224634c282de3c0909010e6b101d30d17bc0a5",
+    "utc": "2026-11-10T13:43:24.177272+00:00",
+    "wire_sha256": "264ee45a35fbb44f987924d11fcbec6cf53f2f79c8bbfe9232db5c5d1c12afea",
+    "wire_bytes": 120498,
+    "decoded_from": "gzip"
+  },
+  {
+    "name": "cerema_access",
+    "url": "https://datafoncier.cerema.fr/sites/datafoncier/files/inline-files/RDV%20DF%2010%20-%20QR_1.pdf",
+    "status": 200,
+    "bytes": 153412,
+    "sha256": "d7ee620925c9e162d27ef58c8ab1d306168ea0f5f051379d09554bad3250c381",
+    "utc": "2026-11-10T13:43:22.967945+00:00"
+  },
+  {
+    "name": "onre2025",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/media/8813/download?inline=",
+    "status": 200,
+    "bytes": 438170,
+    "sha256": "50c12246a0c7fbb581304ab082ce0557ed515a11de718b45d752a135c3fce788",
+    "utc": "2026-11-10T13:43:31.261498+00:00"
+  }
+]

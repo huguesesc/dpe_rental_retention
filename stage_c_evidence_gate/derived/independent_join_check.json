@@ -1,0 +1,15 @@
+{
+  "sql": "SELECT degree,COUNT(*) FROM (SELECT d.id,COUNT(DISTINCT r.building) degree FROM dpe d LEFT JOIN relation r ON d.id=r.id WHERE d.method='1' AND d.kind='appartement' AND d.area>0 AND d.area<=40 GROUP BY d.id) GROUP BY degree",
+  "sql_degrees": {
+    "1": 246,
+    "2": 63,
+    "3": 8,
+    "4": 1
+  },
+  "cohort_distinct_building_groups": 220,
+  "cohort_groups_with_multiple_certificates": 87,
+  "maximum_cohort_certificates_per_group": 9,
+  "cohort_distinct_nonempty_address_keys": 182,
+  "cohort_address_keys_with_multiple_certificates": 67,
+  "cohort_relation_empty_address_keys": 0
+}

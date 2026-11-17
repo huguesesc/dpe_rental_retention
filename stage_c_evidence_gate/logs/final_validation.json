@@ -1,0 +1,28 @@
+{
+  "finalized_at": "2026-11-10T16:55:04.222047+01:00",
+  "python": "3.12.10",
+  "required_deliverables": [
+    "HISTORICAL_DATA_REPRODUCTION.md",
+    "DPE_TREATMENT_AUDIT.csv",
+    "OUTCOME_ACCESS_DECISION.md",
+    "SKILLS_EVALUATION.md",
+    "FINAL_RESEARCH_HANDOFF.md",
+    "SOURCE_REGISTER.csv",
+    "REPRODUCE.md"
+  ],
+  "audit_rows": 318,
+  "audit_columns": 38,
+  "associations": 400,
+  "conditional_cases": 3,
+  "verified_cases": 0,
+  "tests_passed": 17,
+  "protected_reports_match": {
+    "DISCOVERY_ASSESSMENT.md": true,
+    "EVIDENCE_AND_SOURCES.md": true,
+    "FINAL_RECOMMENDATION.md": true,
+    "NEXT_FEASIBILITY_TESTS.md": true
+  },
+  "files_manifested": 52,
+  "manifested_bytes": 4497571,
+  "scope": "Output-directory manifest and four protected parent hashes; not a whole-workspace integrity check"
+}

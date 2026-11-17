@@ -1,0 +1,50 @@
+[
+  {
+    "command": [
+      "C:\\Users\\Hugues Esclapez\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\RESEARCH_DISCOVERY_20261025\\stage_c_evidence_gate\\scripts\\parse_legal_table.py"
+    ],
+    "cwd": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\RESEARCH_DISCOVERY_20261025\\stage_c_evidence_gate",
+    "completed_at": "2026-11-10T16:55:02.209611+01:00",
+    "returncode": 0,
+    "stdout": "parsed 33 33\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\Hugues Esclapez\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\RESEARCH_DISCOVERY_20261025\\stage_c_evidence_gate\\scripts\\reproduce_cohort.py"
+    ],
+    "cwd": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\RESEARCH_DISCOVERY_20261025\\stage_c_evidence_gate",
+    "completed_at": "2026-11-10T16:55:02.440700+01:00",
+    "returncode": 0,
+    "stdout": "{\"records\": 3429, \"columns\": 105, \"unique_ids\": 3429, \"method2021\": 1849, \"small_apartments\": 318, \"group_degree_distribution\": {\"2\": 63, \"1\": 246, \"3\": 8, \"4\": 1}, \"distinct_associations\": 400, \"relation_rows\": 4339, \"relation_columns\": [\"batiment_groupe_id\", \"identifiant_dpe\", \"code_departement_insee\", \"cle_interop_adr\", \"adresse_brut\", \"adresse_geocodee\", \"fiabilite_geocodage\"], \"cohort_labels\": {\"D\": 74, \"F\": 48, \"C\": 11, \"E\": 127, \"G\": 58}}\n{\"sql\": \"SELECT degree,COUNT(*) FROM (SELECT d.id,COUNT(DISTINCT r.building) degree FROM dpe d LEFT JOIN relation r ON d.id=r.id WHERE d.method='1' AND d.kind='appartement' AND d.area>0 AND d.area<=40 GROUP BY d.id) GROUP BY degree\", \"sql_degrees\": {\"1\": 246, \"2\": 63, \"3\": 8, \"4\": 1}, \"cohort_distinct_building_groups\": 220, \"cohort_groups_with_multiple_certificates\": 87, \"maximum_cohort_certificates_per_group\": 9, \"cohort_distinct_nonempty_address_keys\": 182, \"cohort_address_keys_with_multiple_certificates\": 67, \"cohort_relation_empty_address_keys\": 0}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\Hugues Esclapez\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\RESEARCH_DISCOVERY_20261025\\stage_c_evidence_gate\\scripts\\audit.py"
+    ],
+    "cwd": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\RESEARCH_DISCOVERY_20261025\\stage_c_evidence_gate",
+    "completed_at": "2026-11-10T16:55:02.708966+01:00",
+    "returncode": 0,
+    "stdout": "{\n  \"checks\": [\n    \"column missingness\",\n    \"scope categories\",\n    \"parent-child integrity\",\n    \"two-way join multiplicity\",\n    \"temporal range\",\n    \"area/climate absence\",\n    \"snapshot conflicts\"\n  ],\n  \"type_dpe_counts\": {\n    \"dpe arr\\u00eat\\u00e9 2021 3cl logement\": 318\n  },\n  \"establishment_min\": \"2021/07/13 00:00:00\",\n  \"establishment_max\": \"2023/09/02 00:00:00\",\n  \"orphan_relation_certificate_ids\": 0,\n  \"duplicate_relation_pairs\": 0,\n  \"cohort_altitude_sensitive_under_area_proxy\": 47,\n  \"reference_area_column_present\": false,\n  \"climate_zone_column_present\": false,\n  \"relations_are_not_dwelling_ids\": true,\n  \"october_vs_conditional_label_disagreement\": 2\n}\n[('2148E0110193B', 'E'), ('2148E0172007N', 'F'), ('2148E0258409R', 'F')]\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\Hugues Esclapez\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\RESEARCH_DISCOVERY_20261025\\stage_c_evidence_gate\\scripts\\test_audit.py"
+    ],
+    "cwd": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\RESEARCH_DISCOVERY_20261025\\stage_c_evidence_gate",
+    "completed_at": "2026-11-10T16:55:02.915215+01:00",
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "test_area_endpoints (__main__.ClassificationTests.test_area_endpoints) ... ok\ntest_floor_before_fractional_threshold (__main__.ClassificationTests.test_floor_before_fractional_threshold) ... ok\ntest_high_table (__main__.ClassificationTests.test_high_table) ... ok\ntest_interpolation (__main__.ClassificationTests.test_interpolation) ... ok\ntest_invalid (__main__.ClassificationTests.test_invalid) ... ok\ntest_mechanisms (__main__.ClassificationTests.test_mechanisms) ... ok\ntest_monotonic_thresholds (__main__.ClassificationTests.test_monotonic_thresholds) ... ok\ntest_rounding_area_is_not_invariant (__main__.ClassificationTests.test_rounding_area_is_not_invariant) ... ok\ntest_strict_emissions_boundary (__main__.ClassificationTests.test_strict_emissions_boundary) ... ok\ntest_strict_energy_boundary (__main__.ClassificationTests.test_strict_energy_boundary) ... ok\ntest_three_conditional_examples (__main__.ClassificationTests.test_three_conditional_examples) ... ok\ntest_worst_component (__main__.ClassificationTests.test_worst_component) ... ok\ntest_cohort_target (__main__.EvidenceTests.test_cohort_target) ... ok\ntest_deflate_roundtrip (__main__.EvidenceTests.test_deflate_roundtrip) ... ok\ntest_historical_hashes (__main__.EvidenceTests.test_historical_hashes) ... ok\ntest_no_silent_treatment_or_outcome (__main__.EvidenceTests.test_no_silent_treatment_or_outcome) ... ok\ntest_protected_reports (__main__.EvidenceTests.test_protected_reports) ... ok\n\n----------------------------------------------------------------------\nRan 17 tests in 0.058s\n\nOK\n"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "source_path": "C:\\Users\\HUGUES~1\\AppData\\Local\\Temp\\research_discovery_20261025\\bdnb48_dpe.deflate",
+    "destination": "raw/dpe_logement.deflate",
+    "bytes": 373253,
+    "sha256": "9f4cfffb15b40ce3eed62552cb60793d53423d407fc955d45e6aa0500865267d",
+    "expected": "9f4cfffb15b40ce3eed62552cb60793d53423d407fc955d45e6aa0500865267d",
+    "match": true,
+    "recovered_at": "2026-11-10T16:32:11.287293+01:00",
+    "status": "Recovered existing project scratch; NOT fresh HTTP retrieval"
+  },
+  {
+    "source_path": "C:\\Users\\HUGUES~1\\AppData\\Local\\Temp\\research_discovery_20261025\\bdnb48_dpe.csv",
+    "destination": "raw/dpe_logement.csv",
+    "bytes": 2820595,
+    "sha256": "d1a0312c1474623f6423f67d0de150cac1019974bf346dc8fa2979c20c97d8b2",
+    "expected": "d1a0312c1474623f6423f67d0de150cac1019974bf346dc8fa2979c20c97d8b2",
+    "match": true,
+    "recovered_at": "2026-11-10T16:32:11.299316+01:00",
+    "status": "Recovered existing project scratch; NOT fresh HTTP retrieval"
+  },
+  {
+    "source_path": "C:\\Users\\HUGUES~1\\AppData\\Local\\Temp\\research_discovery_20261026\\rel_batiment_groupe_dpe_logement.csv",
+    "destination": "raw/relations.csv",
+    "bytes": 671986,
+    "sha256": "ed91669368fca27ad9a7b60114418fc19d5f42af1f82760b1931d3cd48041817",
+    "expected": "ed91669368fca27ad9a7b60114418fc19d5f42af1f82760b1931d3cd48041817",
+    "match": true,
+    "recovered_at": "2026-11-10T16:32:11.307335+01:00",
+    "status": "Recovered existing project scratch; NOT fresh HTTP retrieval"
+  },
+  {
+    "source_path": "C:\\Users\\HUGUES~1\\AppData\\Local\\Temp\\research_discovery_20261025\\ademe48_current.json",
+    "destination": "raw/ademe_20261025.json",
+    "bytes": 1562,
+    "sha256": "cdf82b50b360f1d18aa74fabce8fd01380945f44291e649c802fe149ed6cdb4b",
+    "expected": "cdf82b50b360f1d18aa74fabce8fd01380945f44291e649c802fe149ed6cdb4b",
+    "match": true,
+    "recovered_at": "2026-11-10T16:32:11.316368+01:00",
+    "status": "Recovered existing project scratch; NOT fresh HTTP retrieval"
+  },
+  {
+    "source_path": "C:\\Users\\HUGUES~1\\AppData\\Local\\Temp\\research_discovery_20261026\\three_linkage_records.json",
+    "destination": "raw/ademe_linkage_20261026.json",
+    "bytes": 1268,
+    "sha256": "f957004c28d13a558bc85c8cecd7a72266b3794a8d7e4a1cf27ab949b33947e5",
+    "expected": "f957004c28d13a558bc85c8cecd7a72266b3794a8d7e4a1cf27ab949b33947e5",
+    "match": true,
+    "recovered_at": "2026-11-10T16:32:11.323876+01:00",
+    "status": "Recovered existing project scratch; NOT fresh HTTP retrieval"
+  },
+  {
+    "source_path": "C:\\Users\\HUGUES~1\\AppData\\Local\\Temp\\research_discovery_20261025\\zip48_directory.json",
+    "destination": "raw/original_zip_directory.json",
+    "sha256": "5751d0c2f92bc3580f3cbd35516701e263aebd6510aef4480fa89e056a63960c",
+    "status": "Recovered original metadata; not independently authenticated response headers"
+  },
+  {
+    "source_path": "C:\\Users\\HUGUES~1\\AppData\\Local\\Temp\\research_discovery_20261025\\ademe48_request.json",
+    "destination": "raw/original_ademe_request.json",
+    "sha256": "a25a4ab0022e7ff9a65d6170dea10d7eb31502bf42148cef6f9029d60c66145b",
+    "status": "Recovered original metadata; not independently authenticated response headers"
+  },
+  {
+    "source_path": "C:\\Users\\HUGUES~1\\AppData\\Local\\Temp\\research_discovery_20261026\\retrievals.json",
+    "destination": "raw/original_retrievals_20261026.json",
+    "sha256": "65ba10febad8c95d67bc7efd6e4ea24e02ff2e38854b9ca815fa92aa4a55fac8",
+    "status": "Recovered original metadata; not independently authenticated response headers"
+  },
+  {
+    "source_path": "C:\\Users\\HUGUES~1\\AppData\\Local\\Temp\\research_discovery_20261026\\archive_directory.json",
+    "destination": "raw/original_archive_directory.json",
+    "sha256": "5b4e2313930dcb2f79cb8de8d6557f3fd0cfb622fcb410d4d7bdebd7ff1c2edb",
+    "status": "Recovered original metadata; not independently authenticated response headers"
+  },
+  {
+    "source_path": "C:\\Users\\HUGUES~1\\AppData\\Local\\Temp\\research_discovery_20261110\\retrievals.json",
+    "destination": "raw/original_retrievals_20261110.json",
+    "sha256": "49a8b57198daaeaf88dbff11db2b495bde82f98aed9c6925c1e062de16cd9f8d",
+    "status": "Recovered original metadata; not independently authenticated response headers"
+  }
+]

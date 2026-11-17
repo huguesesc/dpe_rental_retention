@@ -1,0 +1,31 @@
+{
+  "records": 3429,
+  "columns": 105,
+  "unique_ids": 3429,
+  "method2021": 1849,
+  "small_apartments": 318,
+  "group_degree_distribution": {
+    "2": 63,
+    "1": 246,
+    "3": 8,
+    "4": 1
+  },
+  "distinct_associations": 400,
+  "relation_rows": 4339,
+  "relation_columns": [
+    "batiment_groupe_id",
+    "identifiant_dpe",
+    "code_departement_insee",
+    "cle_interop_adr",
+    "adresse_brut",
+    "adresse_geocodee",
+    "fiabilite_geocodage"
+  ],
+  "cohort_labels": {
+    "D": 74,
+    "F": 48,
+    "C": 11,
+    "E": 127,
+    "G": 58
+  }
+}
