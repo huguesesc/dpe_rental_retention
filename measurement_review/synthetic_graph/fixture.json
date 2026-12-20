@@ -1,0 +1,92 @@
+[
+  {
+    "numero_dpe": "SYN-A",
+    "dpe_a_remplacer": null
+  },
+  {
+    "numero_dpe": "SYN-B",
+    "dpe_a_remplacer": "SYN-A"
+  },
+  {
+    "numero_dpe": "SYN-C",
+    "dpe_a_remplacer": "SYN-B"
+  },
+  {
+    "numero_dpe": "SYN-C",
+    "dpe_a_remplacer": "SYN-B"
+  },
+  {
+    "numero_dpe": "SYN-D",
+    "dpe_a_remplacer": null
+  },
+  {
+    "numero_dpe": "SYN-E",
+    "dpe_a_remplacer": "SYN-D"
+  },
+  {
+    "numero_dpe": "SYN-F",
+    "dpe_a_remplacer": "SYN-D"
+  },
+  {
+    "numero_dpe": "SYN-G",
+    "dpe_a_remplacer": "SYN-H"
+  },
+  {
+    "numero_dpe": "SYN-H",
+    "dpe_a_remplacer": "SYN-G"
+  },
+  {
+    "numero_dpe": "SYN-J",
+    "dpe_a_remplacer": "SYN-J"
+  },
+  {
+    "numero_dpe": "SYN-K",
+    "dpe_a_remplacer": "SYN-GHOST"
+  },
+  {
+    "numero_dpe": "SYN-L",
+    "dpe_a_remplacer": null
+  },
+  {
+    "numero_dpe": "SYN-M",
+    "dpe_a_remplacer": null
+  },
+  {
+    "numero_dpe": "SYN-N",
+    "dpe_a_remplacer": "SYN-L"
+  },
+  {
+    "numero_dpe": "SYN-N",
+    "dpe_a_remplacer": "SYN-M"
+  },
+  {
+    "numero_dpe": "SYN-P",
+    "dpe_a_remplacer": null
+  },
+  {
+    "numero_dpe": "SYN-Q",
+    "dpe_a_remplacer": "SYN-P"
+  },
+  {
+    "numero_dpe": "SYN-Q",
+    "dpe_a_remplacer": null
+  },
+  {
+    "numero_dpe": "SYN-R"
+  },
+  {
+    "numero_dpe": "SYN-S",
+    "dpe_a_remplacer": null,
+    "synthetic_building": "FAKE-BUILDING"
+  },
+  {
+    "numero_dpe": "SYN-T",
+    "dpe_a_remplacer": null,
+    "synthetic_building": "FAKE-BUILDING"
+  },
+  {
+    "numero_dpe": "SYN-S",
+    "dpe_a_remplacer": null,
+    "scenario": "regulatory_attestation_with_same_certificate_number"
+  }
+]
